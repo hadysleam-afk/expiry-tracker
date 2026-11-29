@@ -1,0 +1,15 @@
+# متابعة الصلاحيات (Expiry Tracker)
+
+Arabic pharmacy/grocery expiry and stock tracker. No dependencies, Node 20+.
+
+- Colour-coded expiry status (expired, under 30 days, under 90 days)
+- Search by name or barcode
+- Auto-grouped return list per supplier
+- Optional password via `APP_PASSWORD` environment variable (required when `NODE_ENV=production`)
+
+```
+npm start      # http://localhost:3000
+npm test
+```
+
+Data is stored in a JSON file (`DATA_FILE`). On free hosting with an ephemeral disk, data resets on redeploy; use a free Postgres (Neon) for real use.

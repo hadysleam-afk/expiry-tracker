@@ -1,0 +1,17 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>صلاحيات | لوحة متابعة الأدوية المنتهية</title><meta name="description" content="لوحة عربية لمتابعة صلاحيات الأدوية، حساب الخسارة المتوقعة، وقوائم المرتجعات للموردين"><link rel="stylesheet" href="app.css"></head><body>
+<nav class="top"><div class="brand"><span class="logo">ص</span> صلاحيات</div><div class="nav-r"><a href="#dash">لوحة التحكم</a><a href="#returns">المرتجعات</a><button id="csv" class="ghost">تصدير CSV</button></div></nav>
+<section class="hero"><div class="hero-in"><span class="pill">نسخة تجريبية بأمثلة</span><h1>كل دواء منتهي على الرف <em>فلوس بتضيع</em></h1><p>لوحة واحدة تقولك إيه اللي هيخلص، كام قيمته، وإيه اللي لازم يرجع لأي مورد قبل فوات الأوان.</p><a class="cta" href="#dash">افتح اللوحة</a></div>
+<div class="hero-kpi"><div><b id="h-loss">0</b><small>جنيه خسارة منتهية (أمثلة)</small></div><div><b id="h-risk">0</b><small>جنيه معرّض للانتهاء خلال 90 يوم</small></div></div></section>
+<main id="dash">
+<section id="login" hidden class="card"><h2>تسجيل الدخول</h2><input id="pw" type="password" placeholder="كلمة السر"><button id="go">دخول</button></section>
+<section id="app">
+<div class="demo">بيانات تجريبية: الأدوية والأسعار والكميات المعروضة أمثلة وليست بيانات صيدلية حقيقية</div>
+<div class="kpis"><div class="k expired"><span>منتهي</span><b id="n-expired">0</b></div><div class="k critical"><span>أقل من 30 يوم</span><b id="n-critical">0</b></div><div class="k soon"><span>أقل من 90 يوم</span><b id="n-soon">0</b></div><div class="k ok"><span>سليم</span><b id="n-ok">0</b></div></div>
+<div class="grid"><div class="card"><h3>توزيع الحالة</h3><div class="donut-w"><div id="donut" class="donut"><div><b id="d-total">0</b><small>صنف</small></div></div><ul class="legend"><li><i class="expired"></i>منتهي</li><li><i class="critical"></i>حرج</li><li><i class="soon"></i>قريب</li><li><i class="ok"></i>سليم</li></ul></div></div>
+<div class="card"><h3>هيخلص كل شهر (6 شهور جاية)</h3><div id="bars" class="bars"></div></div></div>
+<div class="card"><h3>إضافة دواء</h3><form id="f"><input name="name" placeholder="اسم الدواء" required><input name="batch" placeholder="التشغيلة"><input name="barcode" placeholder="الباركود"><input name="supplier" placeholder="المورد"><input name="qty" type="number" min="0" placeholder="الكمية" required><input name="price" type="number" min="0" step="0.5" placeholder="سعر الوحدة"><input name="expiry" type="date" required title="تاريخ الصلاحية"><button>إضافة</button></form></div>
+<div class="card"><div class="row"><h3>المخزون</h3><input id="q" placeholder="بحث بالاسم أو الباركود"></div><div class="tw"><table><thead><tr><th>الدواء</th><th>التشغيلة</th><th>المورد</th><th>الكمية</th><th>القيمة</th><th>الصلاحية</th><th>الحالة</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="card" id="returns"><div class="row"><h3>مرتجعات للموردين</h3><button id="copy" class="ghost dark">نسخ القائمة</button></div><div id="ret"></div></div>
+</section></main>
+<footer>صلاحيات · Node.js بدون مكتبات خارجية · بيانات العرض تجريبية</footer>
+<script src="app.js"></script></body></html>

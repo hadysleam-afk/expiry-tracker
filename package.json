@@ -1,0 +1,1 @@
+{"name":"expiry-tracker","version":"1.0.0","description":"Pharmacy expiry and stock tracker (Arabic, zero dependencies)","scripts":{"start":"node server.js","test":"node --test test/*.test.js"},"engines":{"node":">=20"},"license":"MIT"}
