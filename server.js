@@ -3,7 +3,7 @@ const L = require('./lib');
 const DATA = process.env.DATA_FILE || path.join(__dirname, 'data.json');
 const PORT = process.env.PORT || 3000;
 const PASS = process.env.APP_PASSWORD; // secrets only from environment
-if (process.env.NODE_ENV === 'production' && !PASS) { console.error('APP_PASSWORD is required in production'); process.exit(1); }
+if (process.env.NODE_ENV === 'production' && !PASS && process.env.DEMO !== '1') { console.error('APP_PASSWORD is required in production'); process.exit(1); }
 const sessions = new Set();
 const load = () => { try { return JSON.parse(fs.readFileSync(DATA, 'utf8')); } catch { return []; } };
 const save = d => fs.writeFileSync(DATA, JSON.stringify(d));
