@@ -25,4 +25,5 @@ button.ghost{background:#ffffff1a;border:1px solid #ffffff44}button.ghost.dark{b
 .tag{display:inline-block;padding:3px 10px;border-radius:99px;color:#fff;font-size:.78rem}td .del{background:#fee2e2;color:#b91c1c;padding:4px 10px}
 .sup{border:1px solid #e1ece8;border-radius:12px;padding:12px;margin:8px 0}.sup b{color:#0f5c53}.sup ul{margin:6px 0 0;padding-right:18px}
 footer{text-align:center;color:#6b8780;font-size:.85rem;padding:24px}
+footer .credit{display:block;margin-top:6px;color:#0f5c53;font-weight:600;font-size:.85rem}
 @media(max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.hero{padding:40px 16px 70px}.top{padding:10px 14px}.nav-r a{display:none}}
