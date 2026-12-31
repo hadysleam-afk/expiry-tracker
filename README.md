@@ -2,12 +2,11 @@
 
 ![Dashboard](docs/screenshots/dashboard.png)
 
-[![Live demo](https://img.shields.io/badge/live%20demo-salahiyat--expiry.onrender.com-0f766e)](https://salahiyat-expiry.onrender.com)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933)](https://nodejs.org/)
 
 A small, dependency-free board that answers one question for a pharmacy or grocery: which items expire soon, which have already expired, and how much money is sitting in them.
 
-**Live demo:** [salahiyat-expiry.onrender.com](https://salahiyat-expiry.onrender.com) — sample data only. The free server sleeps, so the first load can take up to a minute.
+**Live demo:**  — sample data only. The free server sleeps, so the first load can take up to a minute.
 
 ---
 
